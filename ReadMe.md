@@ -1,5 +1,5 @@
 # 💫 About Me:
-AI/ML Researcher & Developer | Computer Vision | Deep Learning | Data Science | GenAI & LLMs | M.Tech @ IIT Delhi | IIT Guwahati | DTU
+AI/ML Researcher & Developer | Computer Vision | Deep Learning | Data Science | GenAI & LLMs | IIT | DTU
 
 
 ## 🌐 Socials:
